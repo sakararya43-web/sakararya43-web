@@ -1,180 +1,176 @@
-<div align="center">
-
-# 🧙‍♂️ **Sakar Arya** 
-### *The Code Wizard of New Delhi,India*
-
-![Magical Coding](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0a048c4fbdae.gif)
+# 🌃 Sakar Arya - Welcome to Vice City Code
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=9745f5&size=28&center=true&vCenter=true&width=800&lines=✨+Welcome+to+my+Magical+Realm!;🔮+Where+Code+Becomes+Magic;⚡+Casting+Spells+with+[Your primaryTech];🌟+Currently+Brewing:+[Your currentLearning];🪄+[Your motto])](https://git.io/typing-svg)
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=30&duration=2000&pause=1000&color=FF00FF&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Welcome+to+Sakar Arya's+Criminal+Enterprise;Coding+in+Vice+City+Since+Day+One;Ready+to+Steal+Some+Code?" alt="Typing SVG" />
 </div>
-
----
-
-## 🌟 **The Sorcerer's Tale**
-
-> *"[Your favoriteQuote]"*
-
-[Your bio]
-
-**🏰 Currently stationed at:** [Your company]  
-**🔮 Wielding the title of:** [Your role]  
-**⚡ Mystical Status:** [Your currentStatus]  
-**🌟 Superpower:** [Your superpower]
-
-</div>
-
----
 
 <div align="center">
-
-## 🪄 **Magical Spell Arsenal**
-
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
-
-### **Primary Incantations**
-[Your skillIcons]
-
-### **Ancient Languages Mastered**
-![Languages](https://skillicons.dev/icons?i=[Your languages])
-
-**🔥 Master Spell:** `[Your primaryLanguage]`  
-**📚 Currently Learning:** `[Your currentLearning]`  
-**⚡ Tech Stack Magic:** `[Your techStack]`
-
+  <img src="https://gitsk-comp2.vercel.app/api/stats?user=sakararya43-web" />
 </div>
 
----
 
-## 🏰 **Enchanted Projects**
+
+## 🚗 Criminal Stats & Reputation
 
 <div align="center">
-
-![Projects](https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif)
-
+  <table>
+    <tr>
+      <td>
+        <img src="https://img.shields.io/badge/💰_Heists_Completed-∞-32CD32?style=for-the-badge&logo=dollar&logoColor=white&labelColor=000000" />
+      </td>
+      <td>
+        <img src="https://img.shields.io/badge/🔫_Wanted_Level-⭐⭐⭐⭐⭐-FF0000?style=for-the-badge&logo=target&logoColor=white&labelColor=000000" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://img.shields.io/badge/🏢_Territory-New Delhi,India-FF00FF?style=for-the-badge&logo=building&logoColor=white&labelColor=000000" />
+      </td>
+      <td>
+        <img src="https://img.shields.io/badge/👔_Organization-[Your company]-00FFFF?style=for-the-badge&logo=briefcase&logoColor=white&labelColor=000000" />
+      </td>
+    </tr>
+  </table>
 </div>
 
-### 🌟 **[Your project1Name]**
-```magical
-✨ Spell Description: [Your project1Description]
-🔗 Portal Access: [Your project1Link]
-🎭 Enchantment Level: ⭐⭐⭐⭐⭐
+## 🕴️ Criminal Profile
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api?username=sakararya43-web&show_icons=true&theme=synthwave&hide_border=true&bg_color=0a0a0a&title_color=ff00ff&icon_color=00ffff&text_color=ffffff&border_color=ff00ff" alt="GitHub Stats" />
+      </td>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakararya43-web&layout=compact&theme=synthwave&hide_border=true&bg_color=0a0a0a&title_color=ff00ff&text_color=ffffff&border_color=ff00ff" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+```python
+class CriminalMastermind:
+    def __init__(self):
+        self.name = "Sakar Arya"
+        self.alias = "sakararya43-web"
+        self.role = "[Your role]"
+        self.location = "New Delhi,India"
+        self.organization = "[Your company]"
+        self.contact = "sakararya43@gmail.com"
+        self.hideout = "[Your website]"
+    
+    def get_backstory(self):
+        return """
+        [Your bio]
+        """
+    
+    def current_operations(self):
+        return [[Your currentProjects]]
+    
+    def secret_intel(self):
+        return "[Your funFact]"
+    
+    def reputation_status(self):
+        return "LEGENDARY CRIMINAL MASTERMIND"
 ```
 
-### 🔮 **[Your project2Name]**
-```magical
-✨ Spell Description: [Your project2Description]
-🔗 Portal Access: [Your project2Link]
-🎭 Enchantment Level: ⭐⭐⭐⭐⭐
-```
-
-### ⚡ **[Your project3Name]**
-```magical
-✨ Spell Description: [Your project3Description]
-🔗 Portal Access: [Your project3Link]
-🎭 Enchantment Level: ⭐⭐⭐⭐⭐
-```
-
----
+## 🛠️ Criminal Arsenal & Tools
 
 <div align="center">
+  <h3>💻 Digital Weapons</h3>
+  <img src="https://skillicons.dev/icons?i=[Your skills]&theme=dark" />
+  
+  <h3>🔧 Heist Equipment</h3>
+  <img src="https://skillicons.dev/icons?i=[Your frontendSkills]&theme=dark" />
+  
+  <h3>🏪 Underground Network</h3>
+  <img src="https://skillicons.dev/icons?i=git,github,[Your backendSkills]&theme=dark" />
+  
+  <h3>🎮 Gaming & Design</h3>
+  <img src="https://skillicons.dev/icons?i=[Your skills]blender,photoshop,figma,xd,sketch&theme=dark" />
+</div>
 
-## 🏆 **Magical Achievements**
+## 🎯 Active Heists & Operations
 
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
+<div align="center">
+  <h3>🏦 Current Criminal Activities</h3>
+  
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/🎮_Project_Alpha-[Your currentProjects]-FF00FF?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=000000" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/💎_Skill_Mastery-[Your skills]-00FFFF?style=for-the-badge&logo=diamond&logoColor=white&labelColor=000000" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-| Achievement | Description |
-|:---:|:---:|
-| 🏅 **[Your achievement1]** | *First Grand Spell* |
-| 🎖️ **[Your achievement2]** | *Advanced Incantation* |
-| 🏆 **[Your achievement3]** | *Master Wizard Status* |
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sakararya43-web&theme=neon-dark&hide_border=true&background=0a0a0a&stroke=ff00ff&ring=00ffff&fire=ff0000&currStreakLabel=ff00ff&sideLabels=ffffff&dates=ffffff" />
+</div>
 
+## 🏆 Criminal Achievements & Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sakararya43-web&theme=dark_lover&no-frame=true&no-bg=false&margin-w=4&row=2&column=4&title=Stars,Followers,Repositories,Commits,Issues,MultiLanguage,PullRequest,Reviews" />
+</div>
+
+## 📱 Secure Communication Channels
+
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <a href="mailto:sakararya43@gmail.com">
+          <img src="https://img.shields.io/badge/📧_Encrypted_Comms-sakararya43@gmail.com-FF00FF?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=000000" />
+        </a>
+      </td>
+      <td>
+        <a href="[Your website]">
+          <img src="https://img.shields.io/badge/🌐_Secret_Hideout-[Your website]-00FFFF?style=for-the-badge&logo=tor&logoColor=white&labelColor=000000" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+## 📊 Criminal Activity Tracker
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sakararya43-web&bg_color=0a0a0a&color=ff00ff&line=00ffff&point=ff0000&area=true&hide_border=true&custom_title=Criminal%20Activity%20Graph" />
+</div>
+
+## 🎰 Vice City Intel Drop
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=[Your funFact]&author=Sakar Arya&border=true" />
+</div>
+
+## 🌆 Neon Nights Footer
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=neon&color=gradient&customColorList=24&height=150&section=footer&animation=blinking&fontSize=25&text=Keep+It+Criminal%2C+Keep+It+Cool" />
+  
+  <h3>🚗💨 Thanks for visiting Vice City! Remember: In code we trust, in bugs we debug! 🚗💨</h3>
+  
+  <table>
+    <tr>
+      <td>
+        <img src="https://komarev.com/ghpvc/?username=sakararya43-web&color=ff00ff&style=neon&label=Heists+Witnessed" />
+      </td>
+      <td>
+        <img src="https://img.shields.io/badge/🎮_Status-Online_in_Vice_City-00FF00?style=neon&logo=gamepad&logoColor=white&labelColor=000000" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-## 🔮 **Wizard's Progress**
-
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sakararya43-web&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=9745f5&icon_color=9745f5&text_color=ffffff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sakararya43-web&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=9745f5&text_color=ffffff)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sakararya43-web&theme=radical&hide_border=true&background=0d1117&stroke=9745f5&ring=9745f5&fire=ff6b6b&currStreakLabel=9745f5)
-
-</div>
-
----
-
-## 🎯 **Current Quests**
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════╗
-║            QUEST LOG                     ║
-╠══════════════════════════════════════════╣
-║  🎯 Current Mission: [Your currentGoal]     ║
-║  🚀 Next Adventure: [Your nextGoal]         ║
-║  ⏰ Daily Practice: [Your programmingHours] hours ║ 
-║  🎲 Fun Fact: [Your funFact]                ║
-╚══════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🌟 **Magical Statistics**
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
-
-| **Spell Category** | **Power Level** |
-|:---:|:---:|
-| **Coding Hours/Day** | `[Your programmingHours] hours` ⚡ |
-| **Magic Elements** | `[Your techStack]` 🔮 |
-| **Spell Accuracy** | `99.9%` 🎯 |
-| **Mana Level** | `INFINITE` ♾️ |
-
-</div>
-
----
-
-## 🪄 **Summon the Wizard**
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
-
-**Ready to collaborate on magical projects?**
-
-[![LinkedIn Shield](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5)](https://linkedin.com/in/[Your linkedin])
-[![Twitter Shield](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1DA1F2)](https://twitter.com/[Your twitter])
-[![Website Shield](https://img.shields.io/badge/Portfolio-9745f5?style=for-the-badge&logo=About.me&logoColor=white&labelColor=9745f5)]([Your website])
-[![Email Shield](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836)](mailto:sakararya43@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-## 🌟 **Magical Footer**
-
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
-
-```
-✨ "May your code compile on the first try and your bugs be as mythical as unicorns!" ✨
-                                    - Sakar Arya, The Code Wizard
-```
-
-![Snake animation](https://github.com/platane/snk/raw/output/github-contribution-grid-snake.svg)
-
-**🔮 End of magical transmission 🔮**
-
+  <h4>🌃 "In a world full of bugs, be the feature." - Sakar Arya 🌃</h4>
 </div>
