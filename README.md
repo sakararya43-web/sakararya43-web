@@ -1,53 +1,180 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sakar</h1>
+<div align="center">
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+# 🧙‍♂️ **Sakar Arya** 
+### *The Code Wizard of New Delhi,India*
 
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sakararya43-web"><img src="https://www.gitskins.com/api/section/stats?username=sakararya43-web&theme=github-dark&mode=dark" alt="sakararya43-web's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=sakararya43-web&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sakararya43-web's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sakararya43-web&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sakararya43-web&theme=github-dark&mode=dark" alt="Sakar's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sakararya43-web&theme=github-dark&mode=dark" alt="sakararya43-web's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="www.linkedin.com/in/sakar-arya-aa2666351" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Sakar" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+![Magical Coding](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0a048c4fbdae.gif)
 
 <div align="center">
-  <!---->
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=9745f5&size=28&center=true&vCenter=true&width=800&lines=✨+Welcome+to+my+Magical+Realm!;🔮+Where+Code+Becomes+Magic;⚡+Casting+Spells+with+[Your primaryTech];🌟+Currently+Brewing:+[Your currentLearning];🪄+[Your motto])](https://git.io/typing-svg)
+
 </div>
 
-<p align="center"><sub>Sakar</sub></p>
+---
 
-<p align="center"><sub>Sakar · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sakararya43-web">GitSkins</a></sub></p>
+## 🌟 **The Sorcerer's Tale**
+
+> *"[Your favoriteQuote]"*
+
+[Your bio]
+
+**🏰 Currently stationed at:** [Your company]  
+**🔮 Wielding the title of:** [Your role]  
+**⚡ Mystical Status:** [Your currentStatus]  
+**🌟 Superpower:** [Your superpower]
+
+</div>
+
+---
+
+<div align="center">
+
+## 🪄 **Magical Spell Arsenal**
+
+<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
+
+### **Primary Incantations**
+[Your skillIcons]
+
+### **Ancient Languages Mastered**
+![Languages](https://skillicons.dev/icons?i=[Your languages])
+
+**🔥 Master Spell:** `[Your primaryLanguage]`  
+**📚 Currently Learning:** `[Your currentLearning]`  
+**⚡ Tech Stack Magic:** `[Your techStack]`
+
+</div>
+
+---
+
+## 🏰 **Enchanted Projects**
+
+<div align="center">
+
+![Projects](https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif)
+
+</div>
+
+### 🌟 **[Your project1Name]**
+```magical
+✨ Spell Description: [Your project1Description]
+🔗 Portal Access: [Your project1Link]
+🎭 Enchantment Level: ⭐⭐⭐⭐⭐
+```
+
+### 🔮 **[Your project2Name]**
+```magical
+✨ Spell Description: [Your project2Description]
+🔗 Portal Access: [Your project2Link]
+🎭 Enchantment Level: ⭐⭐⭐⭐⭐
+```
+
+### ⚡ **[Your project3Name]**
+```magical
+✨ Spell Description: [Your project3Description]
+🔗 Portal Access: [Your project3Link]
+🎭 Enchantment Level: ⭐⭐⭐⭐⭐
+```
+
+---
+
+<div align="center">
+
+## 🏆 **Magical Achievements**
+
+<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
+
+| Achievement | Description |
+|:---:|:---:|
+| 🏅 **[Your achievement1]** | *First Grand Spell* |
+| 🎖️ **[Your achievement2]** | *Advanced Incantation* |
+| 🏆 **[Your achievement3]** | *Master Wizard Status* |
+
+</div>
+
+---
+
+## 🔮 **Wizard's Progress**
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sakararya43-web&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=9745f5&icon_color=9745f5&text_color=ffffff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sakararya43-web&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=9745f5&text_color=ffffff)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sakararya43-web&theme=radical&hide_border=true&background=0d1117&stroke=9745f5&ring=9745f5&fire=ff6b6b&currStreakLabel=9745f5)
+
+</div>
+
+---
+
+## 🎯 **Current Quests**
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════╗
+║            QUEST LOG                     ║
+╠══════════════════════════════════════════╣
+║  🎯 Current Mission: [Your currentGoal]     ║
+║  🚀 Next Adventure: [Your nextGoal]         ║
+║  ⏰ Daily Practice: [Your programmingHours] hours ║ 
+║  🎲 Fun Fact: [Your funFact]                ║
+╚══════════════════════════════════════════╝
+```
+
+</div>
+
+---
+
+## 🌟 **Magical Statistics**
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
+
+| **Spell Category** | **Power Level** |
+|:---:|:---:|
+| **Coding Hours/Day** | `[Your programmingHours] hours` ⚡ |
+| **Magic Elements** | `[Your techStack]` 🔮 |
+| **Spell Accuracy** | `99.9%` 🎯 |
+| **Mana Level** | `INFINITE` ♾️ |
+
+</div>
+
+---
+
+## 🪄 **Summon the Wizard**
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
+
+**Ready to collaborate on magical projects?**
+
+[![LinkedIn Shield](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5)](https://linkedin.com/in/[Your linkedin])
+[![Twitter Shield](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1DA1F2)](https://twitter.com/[Your twitter])
+[![Website Shield](https://img.shields.io/badge/Portfolio-9745f5?style=for-the-badge&logo=About.me&logoColor=white&labelColor=9745f5)]([Your website])
+[![Email Shield](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836)](mailto:sakararya43@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌟 **Magical Footer**
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
+```
+✨ "May your code compile on the first try and your bugs be as mythical as unicorns!" ✨
+                                    - Sakar Arya, The Code Wizard
+```
+
+![Snake animation](https://github.com/platane/snk/raw/output/github-contribution-grid-snake.svg)
+
+**🔮 End of magical transmission 🔮**
+
+</div>
