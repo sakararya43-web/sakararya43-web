@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 158" width="468" height="158" shape-rendering="crispEdges">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #f0f6fc; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #9aa5b1; }
+      .star { font-family: "Courier New", Courier, monospace; font-size: 15px; font-weight: 700; fill: #4ade80; }
+      .lang { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #9aa5b1; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="467" height="157" rx="12" ry="12" fill="#131921" stroke="#26303d" stroke-width="1"/>
+  <!-- Pixel Identicon (Steel Blue / Graph Coloring) -->
+  <rect x="18" y="24" width="110" height="110" rx="8" ry="8" fill="#1e3246"/>
+  <rect x="34" y="36" width="22" height="22" fill="#4682b4"/>
+  <rect x="62" y="36" width="22" height="22" fill="#60a5fa"/>
+  <rect x="90" y="36" width="22" height="22" fill="#3b82f6"/>
+  <rect x="34" y="64" width="22" height="22" fill="#60a5fa"/>
+  <rect x="62" y="64" width="22" height="22" fill="#1d4ed8"/>
+  <rect x="90" y="64" width="22" height="22" fill="#4682b4"/>
+  <rect x="48" y="92" width="22" height="24" fill="#3b82f6"/>
+  <rect x="76" y="92" width="22" height="24" fill="#60a5fa"/>
+  <!-- Content -->
+  <text x="148" y="42" class="title">Uni_Timetable</text>
+  <text x="148" y="66" class="desc">Automated university exam scheduler</text>
+  <text x="148" y="85" class="desc">using graph coloring (DSATUR, Welsh–</text>
+  <text x="148" y="104" class="desc">Powell) built with FastAPI &amp; React.</text>
+  <!-- Footer -->
+  <text x="148" y="132" class="star">★ 0</text>
+  <circle cx="384" cy="127" r="7" fill="#3776ab"/>
+  <circle cx="382" cy="125" r="2" fill="#ffd43b"/>
+  <text x="398" y="132" class="lang">Python</text>
+</svg>

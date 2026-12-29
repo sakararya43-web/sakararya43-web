@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 198" width="960" height="198" shape-rendering="crispEdges">
+  <defs>
+    <style>
+      .prompt { font-family: "Courier New", Courier, monospace; font-size: 15px; font-weight: 700; fill: #4ade80; letter-spacing: 1.5px; }
+      .name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 800; fill: #f0f6fc; }
+      .bio { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; fill: #e6edf3; }
+      .meta { font-family: "Courier New", Courier, monospace; font-size: 13px; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="0.5" y="0.5" width="959" height="197" rx="14" ry="14" fill="#131921" stroke="#26303d" stroke-width="1"/>
+
+  <!-- Prompt header -->
+  <text x="42" y="54" class="prompt">&gt; ABOUT</text>
+
+  <!-- Name -->
+  <text x="42" y="98" class="name">Sakar Arya</text>
+
+  <!-- Bio -->
+  <text x="42" y="128" class="bio">TypeScript &amp; Python developer building web apps, ML tools &amp; systems.</text>
+  <text x="42" y="150" class="bio">Working on steam-game-recommendation and OcuTrack right now.</text>
+
+  <!-- Meta line -->
+  <text x="42" y="176" class="meta">4 followers  ·  8 repositories  ·  ★ 1 star  ·  New Delhi, India</text>
+
+  <!-- Pixel Avatar frame -->
+  <rect x="786" y="34" width="128" height="128" fill="#ffffff"/>
+  <rect x="790" y="38" width="120" height="120" fill="#0d1117"/>
+  <rect x="794" y="42" width="112" height="112" fill="#f8fafc"/>
+  <!-- Pink pixel identicon inspired by Sakar's GitHub avatar -->
+  <rect x="822" y="64" width="14" height="14" fill="#e59bb8"/>
+  <rect x="864" y="64" width="14" height="14" fill="#e59bb8"/>
+  <rect x="808" y="78" width="84" height="28" fill="#e59bb8"/>
+  <rect x="822" y="106" width="56" height="14" fill="#e59bb8"/>
+  <rect x="822" y="120" width="14" height="14" fill="#e59bb8"/>
+  <rect x="864" y="120" width="14" height="14" fill="#e59bb8"/>
+  <!-- Center cutout -->
+  <rect x="843" y="92" width="14" height="14" fill="#f8fafc"/>
+</svg>
