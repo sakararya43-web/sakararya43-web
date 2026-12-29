@@ -9,12 +9,12 @@
   <rect x="0.5" y="0.5" width="959" height="87" rx="14" ry="14" fill="#131921" stroke="#26303d" stroke-width="1"/>
 
   <!-- Stat 1 -->
-  <text x="44" y="44" class="num">265+</text>
+  <text x="44" y="44" class="num">274</text>
   <text x="44" y="66" class="lbl">COMMITS</text>
 
   <!-- Stat 2 -->
-  <text x="276" y="44" class="num">8</text>
-  <text x="276" y="66" class="lbl">REPOS</text>
+  <text x="276" y="44" class="num">3</text>
+  <text x="276" y="66" class="lbl">PULL REQS</text>
 
   <!-- Stat 3 -->
   <text x="508" y="44" class="num">1</text>
