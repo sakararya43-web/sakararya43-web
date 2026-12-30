@@ -190,7 +190,7 @@
     <rect x="450" y="0" width="14" height="14" rx="2" fill="#1b232e"/>
     <rect x="450" y="18" width="14" height="14" rx="2" fill="#1b232e"/>
     <rect x="450" y="36" width="14" height="14" rx="2" fill="#1b232e"/>
-    <rect x="450" y="54" width="14" height="14" rx="2" fill="#1b232e"/>
+    <rect x="450" y="54" width="14" height="14" rx="2" fill="#14532d"/>
     <rect x="450" y="72" width="14" height="14" rx="2" fill="#1b232e"/>
     <rect x="450" y="90" width="14" height="14" rx="2" fill="#1b232e"/>
     <rect x="450" y="108" width="14" height="14" rx="2" fill="#1b232e"/>
@@ -198,11 +198,11 @@
 
   <!-- Live streak stats -->
   <text x="580" y="84" class="lbl">CURRENT STREAK</text>
-  <text x="580" y="108" class="val">0 days</text>
+  <text x="580" y="108" class="val">1 day</text>
 
   <text x="580" y="136" class="lbl">BEST STREAK</text>
   <text x="580" y="160" class="val">4 days</text>
 
   <text x="580" y="188" class="lbl">THIS YEAR</text>
-  <text x="580" y="212" class="val">277</text>
+  <text x="580" y="212" class="val">279</text>
 </svg>
