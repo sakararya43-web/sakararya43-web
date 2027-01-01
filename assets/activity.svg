@@ -198,7 +198,7 @@
 
   <!-- Live streak stats -->
   <text x="580" y="84" class="lbl">CURRENT STREAK</text>
-  <text x="580" y="108" class="val">1 day</text>
+  <text x="580" y="108" class="val">0 days</text>
 
   <text x="580" y="136" class="lbl">BEST STREAK</text>
   <text x="580" y="160" class="val">4 days</text>
